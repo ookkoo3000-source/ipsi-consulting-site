@@ -37,3 +37,8 @@
     try { if (typeof window.ChannelIO === 'function') window.ChannelIO('onShowMessenger', function () { send('chat_click'); }); } catch (e) {}
   });
 })();
+
+/* 방문 통계(site-stats): 통계 화면용 스크립트를 불러옵니다. 입력 내용·이름·연락처는 보내지 않습니다. */
+(function () { try { if (window.__va) return; window.__va = 1; var s = document.createElement('script'); s.async = true;
+  s.src = 'https://site-stats.ookkoo12.workers.dev/v.js';
+  document.head.appendChild(s); } catch (e) {} })();
